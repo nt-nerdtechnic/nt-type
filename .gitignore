@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.log
+src-tauri/target
+src-tauri/resources/models/*.bin
+spike/*.wav
+spike-jfk.wav
+.agent-team/
+.idea/
+.vscode/

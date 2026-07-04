@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>NT-Type 需要麥克風來擷取你的語音並轉成文字。</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>NT-Type 需要自動化權限,以便將辨識後的文字貼到目前的應用程式。</string>
+    <key>NSInputMonitoringUsageDescription</key>
+    <string>NT-Type 需要輸入監控權限,以便偵測 fn 鍵來啟動語音輸入。</string>
+</dict>
+</plist>
